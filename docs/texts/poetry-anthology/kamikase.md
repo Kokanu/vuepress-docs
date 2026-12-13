@@ -16,7 +16,7 @@ lo je wan titan te ki kisa matin
 lekin hon lo lito, hon ta ja kike le kanisa,<br>
 hon te kota neso ki menwo ja,<br>
 o konen kate men ta matuwa le teka tula kali<br>
-ki lantan pani cina te alu in micin<br>
+ki lantan pani cina te alu in micin hu<br>
 wa je panli saman so laki lipu kontatu<br>
 pi pani wi apaki eme wa nile un lunti
 
