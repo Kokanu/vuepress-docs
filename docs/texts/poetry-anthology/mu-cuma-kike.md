@@ -11,7 +11,7 @@ lekin inatan mi le se apaki kuwan<br>
 nenka ta mi le no teka in ja pi na muwesi tiju wan<br>
 te, hon kota te ki mi, le koman pi sinsi je santi ani.<br>
 wisan je loso ani wa ta mi le alu in hu le no nan te lun kapu<br>
-in teka mi wan, in pula jon wen tipa kuwan.<br>
+in teka mi wan, in puka jon wen tipa kuwan.<br>
 hon kate men ja le konkulen conca, le kapu salila wija mu hukun loso,<br>
 lekin in mi le lun moto wija kanisa je kuwan kin.
 
