@@ -13,7 +13,7 @@ te mulu wija kota maciko len<br>
 un mita je pan moto wa saman so pesuwan je<br>
 lo je wan titan te ki kisa matin
 
-lekin hon lo lito, hon ta ja sena le kanisa,<br>
+lekin hon lo lito, hon ta ja kike le kanisa,<br>
 hon te kota neso ki menwo ja,<br>
 o konen kate men ta matuwa le teka tula kali<br>
 ki lantan pani cina te alu in micin<br>
