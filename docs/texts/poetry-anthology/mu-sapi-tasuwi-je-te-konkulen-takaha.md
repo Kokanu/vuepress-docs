@@ -23,7 +23,7 @@ je nin talun te lo picijo wiki pi tuko je teka loso antomi.
 le wen sikin. kun je nin wi no wisan<br>
 le tawawa uli tepu wi no onin pi polan je mu teka ja,<br>
 men luwa je kosan lito. ja le inatan in sema tonko<br>
-je amo kike je nin maku ne, in talika je ta ja le solu po oke<br>
+je amo kike je ne nin maku, in talika je ta ja le solu po oke<br>
 wija no kota po te tun in sin ta wan nin le pesuwan te tun in<br>
 un talika je ta pani je haja le lun lanki in powele je pumi sone.
 
