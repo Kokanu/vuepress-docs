@@ -6,7 +6,7 @@ description: Translation of "Ozymandias" (Percy Bysshe Shelley)
 
 # Osimantija
 
-mi le teka wisan in mu lo te sun jan je cune lan<br>
+mi le teka wisan in mu lo te sun jan je cune lan hu<br>
 wa te kota in ne: ha picijo ipuwe cenpo je nula salila<br>
 le se pi jan tuko powele. pi sekano ja pi malo powele,<br>
 pi kali osa, men pa sila kapu le posa sopa, men muku kujo<br>
