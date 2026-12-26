@@ -4,6 +4,8 @@ title: Osimantija
 description: Translation of "Be Drunk" (Charles Baudelaire)
 ---
 
+# o nase
+
 tu le pesuwan te nase pi ani ten. na le ani: le wen wan solu samo. po te no pela in puka loso wen ten wa te lun kapu in tepu lenka le lun wanku ki pumi hu, men tu le pesuwan te nase wi no luka.
 
 lekin wija ci ka? pani pan nase ili lika kalawa ili tuntan kun wija talika tu. lekin o nase.
