@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="en-US">
+<html lang="en-US" data-color-mode="auto" data-color-mode-switch="true">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <meta name="generator" content="VuePress 2.0.0-rc.31" />
+    <meta name="generator" content="VuePress 2.0.0-rc.33" />
     <style>
       :root {
         --vp-c-bg: #fff;
@@ -19,25 +19,39 @@
       }
     </style>
     <script>
-      const useChoice = localStorage.getItem('vuepress-color-scheme')
-      const systemStatus =
-        'matchMedia' in window
-          ? window.matchMedia('(prefers-color-scheme: dark)').matches
-          : false
+      ;(() => {
+        const root = document.documentElement
+        // `colorMode` and `colorModeSwitch` are injected into this template at
+        // build time, so the very first paint can follow the theme options
+        const colorMode = root.dataset.colorMode || 'auto'
+        const colorModeSwitch = root.dataset.colorModeSwitch !== 'false'
+        const prefersDark = window.matchMedia(
+          '(prefers-color-scheme: dark)',
+        ).matches
+        let isDark = false
 
-      if (useChoice === 'light') {
-        document.documentElement.dataset.theme = 'light'
-      } else if (useChoice === 'dark' || systemStatus) {
-        document.documentElement.dataset.theme = 'dark'
-      }
+        if (!colorModeSwitch) {
+          // switching is disabled, the mode is not a preference
+          isDark = colorMode === 'dark'
+        } else {
+          // the stored preference falls back to the configured mode, and
+          // `auto` follows the system
+          const preference =
+            localStorage.getItem('vuepress-color-scheme') || colorMode
+
+          isDark = preference === 'auto' ? prefersDark : preference === 'dark'
+        }
+
+        root.dataset.theme = isDark ? 'dark' : 'light'
+      })()
     </script>
     <title>Kokanu</title><meta name="description" content="The minimal IAL.">
-    <link rel="preload" href="/assets/style-C8jPRGKC.css" as="style"><link rel="stylesheet" href="/assets/style-C8jPRGKC.css">
-    <link rel="modulepreload" href="/assets/app-ytT20SaP.js"><link rel="modulepreload" href="/assets/404.html-CnLCeQ05.js">
+    <link rel="preload" href="/assets/style-dh9Jr6pU.css" as="style"><link rel="stylesheet" href="/assets/style-dh9Jr6pU.css">
+    <link rel="modulepreload" href="/assets/app-CGBQ4dNl.js"><link rel="modulepreload" href="/assets/404.html-8TO79dAd.js">
     
   </head>
   <body>
-    <div id="app"><!--[--><div class="vp-theme-container" vp-container data-v-e5d8e7f6><main class="page" data-v-e5d8e7f6><div vp-content data-v-e5d8e7f6><h1 data-v-e5d8e7f6>404</h1><blockquote data-v-e5d8e7f6>There&#39;s nothing here.</blockquote><a class="route-link" href="/" data-v-e5d8e7f6>Take me home</a></div></main></div><!--[--><!----><!--]--><!--]--></div>
-    <script type="module" src="/assets/app-ytT20SaP.js" defer></script>
+    <div id="app"><!--[--><div class="vp-theme-container" vp-container data-v-20b360e2><main class="page" data-v-20b360e2><div vp-content data-v-20b360e2><h1 data-v-20b360e2>404</h1><blockquote data-v-20b360e2>There&#39;s nothing here.</blockquote><a class="route-link" href="/" data-v-20b360e2>Take me home</a></div></main></div><!--[--><!----><!--]--><!--]--></div>
+    <script type="module" src="/assets/app-CGBQ4dNl.js" defer></script>
   </body>
 </html>
