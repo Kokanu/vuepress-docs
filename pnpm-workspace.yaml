@@ -10,4 +10,4 @@ minimumReleaseAgeExclude:
   - '@vuepress/plugin-prismjs@2.0.0-rc.137'
   - '@vuepress/plugin-seo@2.0.0-rc.137'
   - '@vuepress/plugin-sitemap@2.0.0-rc.137'
-  - '@vuepress/theme-default@2.0.0-rc.137'
+  - '@vuepress/theme-classic@2.0.0-rc.137'
