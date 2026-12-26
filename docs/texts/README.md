@@ -10,4 +10,5 @@ To practice your Kokanu skills, there are a few example texts that have been tra
 
 - [lanki je lipu namu](./lanki-je-lipu-namu.md)
 - [o teneme mulu](./o-teneme-mulu.md)
+- [o nase](./o-nase.md)
 - [Poetry Anthology](./poetry-anthology/)

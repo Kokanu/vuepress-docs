@@ -93,7 +93,8 @@ export default defineUserConfig({
           children: [
             'README.md',
             'lanki-je-lipu-namu.md',
-            'o-teneme-mulu.md'
+            'o-teneme-mulu.md',
+            'o-nase.md',
             // add more texts later
           ]
         },
