@@ -1,6 +1,6 @@
 ---
 lang: en-US
-title: Example Texts
+title: titi tu le wi mulu ju
 description: Translation of "Your breast is enough" (Pablo Neruda)
 ---
 
