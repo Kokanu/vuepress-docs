@@ -95,6 +95,7 @@ export default defineUserConfig({
             'lanki-je-lipu-namu.md',
             'o-teneme-mulu.md',
             'o-nase.md',
+            'titi-tu-le-wi-mulu-ju.md',
             // add more texts later
           ]
         },
